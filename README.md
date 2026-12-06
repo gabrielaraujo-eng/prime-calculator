@@ -12,17 +12,6 @@ Projeto educacional que explora a Fórmula de Willans para calcular o n-ésimo p
 - `euler_polynomial.py`: experimento com o Polinômio de Euler.
 - `index.html`: página de apresentação para o GitHub Pages.
 
-## Executar localmente
-
-```bash
-git clone https://github.com/gabrielaraujo-eng/prime-calculator.git
-cd prime-calculator
-python3 willans_formula.py
-python3 euler_polynomial.py
-```
-
-A Fórmula de Willans cresce rapidamente em custo computacional. O projeto é voltado ao estudo da ideia matemática, não ao cálculo eficiente de primos grandes.
-
 ## GitHub Pages
 
 O workflow em `.github/workflows/pages.yml` publica a página de apresentação. Para ativar a publicação pela primeira vez, abra **Settings → Pages** no repositório e selecione **GitHub Actions** como fonte.
