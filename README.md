@@ -3,6 +3,7 @@
 
 
 Projeto educacional que explora a Fórmula de Willans para calcular o n-ésimo primo e o Polinômio de Euler como gerador de números frequentemente primos.
+
 ![Top Language](https://img.shields.io/github/languages/top/gabrielaraujo-eng/prime-calculator)
 ![Languages Count](https://img.shields.io/github/languages/count/gabrielaraujo-eng/prime-calculator)
 ![Code Size](https://img.shields.io/github/languages/code-size/gabrielaraujo-eng/prime-calculator)
