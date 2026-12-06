@@ -8,6 +8,8 @@ Projeto educacional que explora a Fórmula de Willans para calcular o n-ésimo p
 ![Languages Count](https://img.shields.io/github/languages/count/gabrielaraujo-eng/prime-calculator)
 ![Code Size](https://img.shields.io/github/languages/code-size/gabrielaraujo-eng/prime-calculator)
 ![Repository Size](https://img.shields.io/github/repo-size/gabrielaraujo-eng/prime-calculator)
+![Link Checker](https://github.com/gabrielaraujo-eng/prime-calculator/actions/workflows/link-checker.yml/badge.svg)
+![Deploy Status](https://github.com/gabrielaraujo-eng/prime-calculator/actions/workflows/pages.yml/badge.svg)
 
 ## Arquivos
 
