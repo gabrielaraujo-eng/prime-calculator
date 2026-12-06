@@ -1,6 +1,7 @@
 # Calculadora de Números Primos
 
 Projeto educacional que explora a Fórmula de Willans para calcular o n-ésimo primo e o Polinômio de Euler como gerador de números frequentemente primos.
+![Repository Size](https://img.shields.io/github/repo-size/gabrielaraujo-eng/prime-calculator)
 
 ## Arquivos
 
